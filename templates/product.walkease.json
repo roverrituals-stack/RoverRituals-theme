@@ -91,7 +91,7 @@
             "price_bold": false,
             "badge_hide": false,
             "taxes_hide": false,
-            "shipping_hide": false,
+            "shipping_hide": true,
             "padding_top": 8,
             "padding_bottom": 0
           }
@@ -357,7 +357,7 @@
         "container_padding": 30,
         "container_color": "#ffffff",
         "container_border_color": "#b0014d",
-        "container_text": "&nbsp;<strong>50% OFF BLACK FRIDAY SALE</strong>",
+        "container_text": "<strong>50% Off Black Friday Sale - Ends Sunday</strong>&nbsp;",
         "container_text_bg": "#b0014d",
         "container_text_txt": "#ffffff",
         "show_container_mb": true,
