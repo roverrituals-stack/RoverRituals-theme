@@ -118,9 +118,9 @@
             "swatchStyle": "square-round-corners",
             "swatchSize": 50,
             "swatchHeight": 50,
-            "size_trigger": "size",
-            "chart_id": "Size Chart",
-            "size_page": "walkease-pro-size"
+            "size_trigger": "",
+            "chart_id": "",
+            "size_page": ""
           }
         },
         "quantity_selector": {
