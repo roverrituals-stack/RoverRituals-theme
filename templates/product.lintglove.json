@@ -91,7 +91,7 @@
             "price_bold": false,
             "badge_hide": false,
             "taxes_hide": false,
-            "shipping_hide": false,
+            "shipping_hide": true,
             "padding_top": 8,
             "padding_bottom": 0
           }
@@ -224,7 +224,6 @@
         },
         "inventory_qFQUbD": {
           "type": "inventory",
-          "disabled": true,
           "settings": {
             "text_style": "body",
             "bar_font_size": 14,
@@ -232,10 +231,10 @@
             "show_inventory_bar": true,
             "show_inventory_pill": true,
             "text_soldout": "Unfortunately this item is sold-out!",
-            "text_untracked": "Currently this item has stock!",
+            "text_untracked": "In Stock, For Fast Shipping",
             "text_low_one": "Hurry up! Only 1 item is in stock",
             "text_low_many": "Hurry up! Only [qty] items are in stock.",
-            "text_normal": "Currently [qty] items are in stock!",
+            "text_normal": "In Stock, For Fast Shipping",
             "inv_bar_height": 3,
             "inv_bar_radius": 0,
             "normal_pill_color": "#3ed660",
@@ -342,7 +341,7 @@
         "container_padding": 30,
         "container_color": "#ffffff",
         "container_border_color": "#b0014d",
-        "container_text": "&nbsp;<strong>50% OFF BLACK FRIDAY SALE</strong>",
+        "container_text": "<strong>50% Off Black Friday Sale&nbsp;- Ends Sunday</strong>&nbsp;",
         "container_text_bg": "#b0014d",
         "container_text_txt": "#ffffff",
         "show_container_mb": true,
