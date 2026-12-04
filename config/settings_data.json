@@ -500,6 +500,11 @@
           "bundle_cart_validation": false,
           "custom_script_and_style": "<script></script>\n<style>\nlb-recommendations { contain: inline-size; }\n</style>"
         }
+      },
+      "8651273087494775001": {
+        "type": "shopify://apps/bayengage-email-marketing/blocks/bayengage-embed/8614585b-d13d-43f9-bedc-abbb26a11ca6",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
